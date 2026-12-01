@@ -223,7 +223,9 @@ const About = ({ isReady = true, transitionRef }) => {
              <div className="absolute inset-0 bg-[#0a0a0a] flex items-center justify-center p-4 sm:p-8 overflow-hidden underline-offset-4">
                   <pre className="text-green-500/80 font-mono text-[min(3.5vw,14px)] sm:text-base leading-relaxed">
                     {`const ishan = {
-  role: "Dev/AI-ML/Backend",
+  roles: ["SWE", "AI Engineer",
+          "FullStack Engineer",
+          "Backend Engineer"],
   passion: "Build, Innovate, Solve",
   skills: ["Python", "JavaScript",
            "TypeScript", "Java"],
