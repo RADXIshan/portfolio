@@ -9,6 +9,7 @@ import node from "../assets/node.png";
 import python from "../assets/python.png";
 import java from "../assets/java.png";
 import javascript from "../assets/javascript.png";
+import typescript from "../assets/typescript.png";
 import tailwind from "../assets/tailwind.png";
 import git from "../assets/git.png";
 import bootstrap from "../assets/bootstrap.png";
@@ -40,8 +41,9 @@ const skillsData = [
   {
     category: "Languages",
     items: [
-      { name: "JavaScript", img: javascript },
       { name: "Python", img: python },
+      { name: "JavaScript", img: javascript },
+      { name: "TypeScript", img: typescript },
       { name: "Java", img: java },
     ],
   },
@@ -327,7 +329,7 @@ const Skills = ({ isReady = true }) => {
             CORE — TOOLS
           </span>
           <span className="text-[10px] font-mono text-white/50 uppercase tracking-widest leading-none font-bold">
-            FRONTEND — BACKEND — AI/ML
+            FULLSTACK — BACKEND — FRONTEND — AI/ML
           </span>
         </div>
       </div>

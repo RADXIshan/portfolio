@@ -225,7 +225,8 @@ const About = ({ isReady = true, transitionRef }) => {
                     {`const ishan = {
   role: "Dev/AI-ML/Backend",
   passion: "Build, Innovate, Solve",
-  skills: ["Python", "JavaScript", "Java"],
+  skills: ["Python", "JavaScript",
+           "TypeScript", "Java"],
   status: "Ready"
 };`}
                   </pre>

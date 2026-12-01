@@ -4,7 +4,7 @@ import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { ArrowUpRight, Github } from "lucide-react";
 import SplitType from "split-type";
-import syncspace from "../assets/syncspace.png";
+import curio from "../assets/curio.png";
 import ainews from "../assets/ainews.png";
 import mindtrace from "../assets/mindtrace.png";
 
@@ -19,6 +19,14 @@ const Projects = ({ isReady = true }) => {
     const projects = [
         {
             id: 1,
+            name: "Curio",
+            description: "An AI-powered knowledge hub and Notion-style second brain for saved Instagram reels and posts, featuring automated Playwright sync, hybrid vector search, and a grounded Gemini RAG chatbot.",
+            image: curio,
+            githublink: "https://github.com/RADXIshan/Curio",
+            technologies: ["FastAPI", "React", "TypeScript", "Playwright", "Gemini 3.5"]
+        },
+        {
+            id: 2,
             name: "MindTrace",
             description: "An AI memory assistant for Ray-Ban Meta smart glasses and similar wearables, providing real-time face recognition and context-aware support to navigate social interactions confidently.",
             image: mindtrace,
@@ -26,22 +34,13 @@ const Projects = ({ isReady = true }) => {
             technologies: ["FastAPI", "OpenCV", "PyTorch", "Gemini 2.5"]
         },
         {
-            id: 2,
+            id: 3,
             name: "AI News",
             description: "An intelligent, automated news aggregation system that scrapes, processes, and curates AI-related content from multiple sources with daily personalized digests.",
             image: ainews,
             githublink: "https://github.com/RADXIshan/AI-News-Aggregator",
             liveLink: "https://ai-news-aggregator-digest.vercel.app",
             technologies: ["Python", "BS4", "Gemini API", "PostgreSQL"]
-        },
-        {
-            id: 3,
-            name: "SyncSpace",
-            description: "A comprehensive real-time team collaboration platform with video conferencing, messaging, and AI productivity tools built for modern teams.",
-            image: syncspace,
-            githublink: "https://github.com/RADXIshan/SyncSpace",
-            liveLink: "https://syncspace-client.vercel.app",
-            technologies: ["Node.js", "Socket.io", "WebRTC", "PostgreSQL"]
         }
     ];
 
@@ -225,7 +224,7 @@ const Projects = ({ isReady = true }) => {
                 </h1>
 
                 <div className="absolute bottom-12 md:bottom-20 right-6 md:right-20 flex flex-col items-end gap-2 text-right opacity-30">
-                    <span className="text-[10px] font-mono text-white uppercase tracking-widest leading-none underline-offset-4 decoration-purple-500 font-bold">2025 — 2026</span>
+                    <span className="text-[10px] font-mono text-white uppercase tracking-widest leading-none underline-offset-4 decoration-purple-500 font-bold">2025 — 2027</span>
                     <span className="text-[10px] font-mono text-white/50 uppercase tracking-widest leading-none font-bold">INDIA</span>
                 </div>
             </div>
